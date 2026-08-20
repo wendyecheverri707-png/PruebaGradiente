@@ -16,7 +16,7 @@ from matplotlib import cm
 import streamlit as st
 
 # =========================================================
-# Configuración general de la página
+# Confguración general de la página
 # =========================================================
 st.set_page_config(
     page_title="Descenso de Gradiente — Módulo 3",
